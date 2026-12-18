@@ -1,0 +1,8 @@
+torch>=2.3
+transformers
+numpy
+scipy
+matplotlib
+tqdm
+# GDAL Python bindings; must match the system GDAL version (or: conda install -c conda-forge gdal)
+gdal

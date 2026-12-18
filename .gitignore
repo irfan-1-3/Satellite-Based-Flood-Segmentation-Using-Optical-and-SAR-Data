@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+# dataset, checkpoints and run outputs
+Sen2GF3Floods/
+flood_model_checkpoints/
+*.pth
+*.pt
+*.safetensors
